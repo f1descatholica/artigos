@@ -5,8 +5,8 @@
     "exemplo_post": "https://f1descatholica.blogspot.com/2026/11/a-destruicao-da-presenca-real-como-o.html",
     "palavras_titulo": [
       "ilusão",
-      "ruína",
       "cristo",
+      "ruína",
       "amor",
       "caridade"
     ]
@@ -18,8 +18,8 @@
     "palavras_titulo": [
       "revolucionário",
       "vaticano",
-      "judaico",
       "espírito",
+      "judaico",
       "logos"
     ]
   },
@@ -29,10 +29,10 @@
     "exemplo_post": "https://f1descatholica.blogspot.com/2026/01/livro-sobre-duas-asas-fe-humilde-e-bom.html",
     "palavras_titulo": [
       "bispo",
-      "novak",
-      "michael",
       "senso",
-      "humilde"
+      "michael",
+      "duas",
+      "livro"
     ]
   },
   {
@@ -41,10 +41,10 @@
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/10/a-destronizacao-liturgica-de-cristo-rei.html",
     "palavras_titulo": [
       "litúrgica",
-      "cristo",
-      "festas",
+      "destronização",
       "duas",
-      "teologias"
+      "teologias",
+      "cristo"
     ]
   },
   {
@@ -52,9 +52,9 @@
     "ocorrencias": 5,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/08/crise-da-fe-na-igreja-sinodal-para-alem.html",
     "palavras_titulo": [
+      "para",
       "igreja",
       "crise",
-      "para",
       "verdade",
       "nougué"
     ]
@@ -64,11 +64,23 @@
     "ocorrencias": 5,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/05/a-contradicao-sacramental-na-fsspx-um.html",
     "palavras_titulo": [
-      "sacramental",
       "fsspx",
-      "contradição",
       "princípio",
+      "sacramental",
+      "contradição",
       "cautela"
+    ]
+  },
+  {
+    "tag": "valdenses",
+    "ocorrencias": 4,
+    "exemplo_post": "https://f1descatholica.blogspot.com/2026/11/a-navalha-que-cortou-metafisica-os.html",
+    "palavras_titulo": [
+      "raízes",
+      "ruína",
+      "navalha",
+      "moderna",
+      "cortou"
     ]
   },
   {
@@ -77,10 +89,10 @@
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/07/a-supremacia-de-cristo-rei-versus.html",
     "palavras_titulo": [
       "relativismo",
-      "roberto",
       "livro",
+      "roberto",
       "mattei",
-      "versus"
+      "homem"
     ]
   },
   {
@@ -90,9 +102,9 @@
     "palavras_titulo": [
       "francisco",
       "cardeal",
-      "doutrina",
       "ruptura",
-      "amoris"
+      "matrimónio",
+      "laetitia"
     ]
   },
   {
@@ -101,10 +113,10 @@
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/10/analisando-defesa-do-cardeal-prevost-ao.html",
     "palavras_titulo": [
       "igreja",
-      "senador",
-      "complexidade",
       "papa",
-      "aborto"
+      "defesa",
+      "complexidade",
+      "moral"
     ]
   },
   {
@@ -113,9 +125,9 @@
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/08/as-martires-de-belorado-um-caso-de.html",
     "palavras_titulo": [
       "belorado",
-      "igreja",
       "conciliar",
-      "caso",
+      "igreja",
+      "mártires",
       "autoritarismo"
     ]
   },
@@ -127,8 +139,32 @@
       "great",
       "gertrude",
       "saint",
-      "morte",
+      "dolan",
       "bispo"
+    ]
+  },
+  {
+    "tag": "Carlos Bezerra",
+    "ocorrencias": 2,
+    "exemplo_post": "https://f1descatholica.blogspot.com/2026/11/a-navalha-que-cortou-metafisica-os.html",
+    "palavras_titulo": [
+      "ruína",
+      "navalha",
+      "raízes",
+      "moderna",
+      "cortou"
+    ]
+  },
+  {
+    "tag": "Pedro Valdo",
+    "ocorrencias": 2,
+    "exemplo_post": "https://f1descatholica.blogspot.com/2026/11/a-navalha-que-cortou-metafisica-os.html",
+    "palavras_titulo": [
+      "ruína",
+      "navalha",
+      "raízes",
+      "moderna",
+      "cortou"
     ]
   },
   {
@@ -136,11 +172,11 @@
     "ocorrencias": 2,
     "exemplo_post": "https://f1descatholica.blogspot.com/2026/09/martires-da-fe-e-da-missao-destruicao.html",
     "palavras_titulo": [
-      "brasil",
-      "martírio",
       "despotismo",
       "jesuítico",
-      "destruição"
+      "brasil",
+      "pombalino",
+      "cristandade"
     ]
   },
   {
@@ -149,10 +185,22 @@
     "exemplo_post": "https://f1descatholica.blogspot.com/2026/09/da-ordem-natural-ao-estado-moderno.html",
     "palavras_titulo": [
       "estado",
-      "igreja",
+      "ordem",
       "crítica",
       "hobbes",
       "hoppe"
+    ]
+  },
+  {
+    "tag": "lollardos",
+    "ocorrencias": 2,
+    "exemplo_post": "https://f1descatholica.blogspot.com/2026/07/hereges-fogueiras-e-o-bom-senso.html",
+    "palavras_titulo": [
+      "senso",
+      "verdadeira",
+      "história",
+      "hereges",
+      "fogueiras"
     ]
   },
   {
@@ -161,10 +209,10 @@
     "exemplo_post": "https://f1descatholica.blogspot.com/2026/07/kant-o-verdadeiro-pai-da-nouvelle.html",
     "palavras_titulo": [
       "kant",
-      "théologie",
       "nouvelle",
+      "théologie",
       "verdadeiro",
-      "oração"
+      "pensamentos"
     ]
   },
   {
@@ -172,11 +220,11 @@
     "ocorrencias": 2,
     "exemplo_post": "https://f1descatholica.blogspot.com/2026/02/os-arautos-do-evangelho-origens-relacao.html",
     "palavras_titulo": [
-      "origens",
       "arautos",
-      "evangelho",
+      "controvérsias",
       "relação",
-      "controvérsias"
+      "evangelho",
+      "origens"
     ]
   },
   {
@@ -185,10 +233,10 @@
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/07/livro-orientacoes-sobre-o-espiritismo.html",
     "palavras_titulo": [
       "espiritismo",
-      "michael",
+      "editora",
       "padre",
-      "orientações",
-      "livro"
+      "livro",
+      "sobre"
     ]
   },
   {
@@ -196,8 +244,8 @@
     "ocorrencias": 2,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/05/lista-das-principais-obras-de-orlando.html",
     "palavras_titulo": [
-      "lista",
       "fedeli",
+      "lista",
       "obras",
       "orlando",
       "principais"
@@ -211,8 +259,8 @@
       "alain",
       "pascal",
       "protestantismo",
-      "face",
-      "oculta"
+      "oculta",
+      "face"
     ]
   },
   {
@@ -221,10 +269,10 @@
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/06/a-teologia-politica-de-leao-xiv-lei.html",
     "palavras_titulo": [
       "leão",
-      "política",
-      "desnaturada",
       "teologia",
-      "natural"
+      "natural",
+      "política",
+      "desnaturada"
     ]
   },
   {
@@ -233,10 +281,10 @@
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/01/segundo-alfredo-saenz-na-obra-la-nave-y.html",
     "palavras_titulo": [
       "modernismo",
-      "tempestades",
+      "nave",
       "alfredo",
       "segundo",
-      "nave"
+      "propulsores"
     ]
   },
   {
@@ -245,8 +293,8 @@
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/12/livros-revolucao-em-tiara-e-capa-um.html",
     "palavras_titulo": [
       "infalibilidade",
-      "livros",
-      "capa",
+      "verdadeira",
+      "papas",
       "revolução",
       "dossiê"
     ]
@@ -256,11 +304,11 @@
     "ocorrencias": 2,
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/12/francisco-e-zuppi-aprovam-evento.html",
     "palavras_titulo": [
-      "aprovam",
-      "evento",
-      "zuppi",
+      "voltado",
       "basílica",
-      "porta"
+      "evento",
+      "passando",
+      "comunidade"
     ]
   },
   {
@@ -268,11 +316,11 @@
     "ocorrencias": 2,
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/11/o-processo-sinodal-uma-caixa-de-pandora.html",
     "palavras_titulo": [
-      "izcue",
-      "josé",
-      "julio",
+      "ureta",
       "livro",
-      "ureta"
+      "julio",
+      "loredo",
+      "izcue"
     ]
   },
   {
@@ -280,11 +328,11 @@
     "ocorrencias": 2,
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/11/o-processo-sinodal-uma-caixa-de-pandora.html",
     "palavras_titulo": [
-      "izcue",
-      "josé",
-      "julio",
+      "ureta",
       "livro",
-      "ureta"
+      "julio",
+      "loredo",
+      "izcue"
     ]
   },
   {
@@ -292,11 +340,11 @@
     "ocorrencias": 2,
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/10/intervencoes-em-ordens-religiosas-e.html",
     "palavras_titulo": [
-      "ordens",
-      "ataque",
-      "práticas",
       "intervenções",
-      "religiosas"
+      "ataque",
+      "tradicionais",
+      "congregações",
+      "ordens"
     ]
   },
   {
@@ -305,10 +353,34 @@
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/10/declinio-do-catolicismo-crescimento-do.html",
     "palavras_titulo": [
       "protestantismo",
-      "catolicismo",
       "brasil",
-      "crescimento",
-      "declínio"
+      "declínio",
+      "catolicismo",
+      "crescimento"
+    ]
+  },
+  {
+    "tag": "Frade João Duns Escoto",
+    "ocorrencias": 1,
+    "exemplo_post": "https://f1descatholica.blogspot.com/2026/11/a-navalha-que-cortou-metafisica-os.html",
+    "palavras_titulo": [
+      "ruína",
+      "navalha",
+      "raízes",
+      "moderna",
+      "cortou"
+    ]
+  },
+  {
+    "tag": "John Wycliffe",
+    "ocorrencias": 1,
+    "exemplo_post": "https://f1descatholica.blogspot.com/2026/11/a-navalha-que-cortou-metafisica-os.html",
+    "palavras_titulo": [
+      "ruína",
+      "navalha",
+      "raízes",
+      "moderna",
+      "cortou"
     ]
   },
   {
@@ -316,11 +388,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2026/11/quando-soberania-do-homem-substitui-de.html",
     "palavras_titulo": [
-      "direito",
-      "ilusão",
+      "soberania",
       "humana",
       "divino",
-      "quando"
+      "substitui",
+      "direito"
     ]
   },
   {
@@ -328,11 +400,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2026/11/a-obediencia-que-sustenta-tiranos-e.html",
     "palavras_titulo": [
-      "ilusão",
-      "como",
       "tiranos",
+      "desmonta",
+      "obediência",
       "ironia",
-      "obediência"
+      "constrói"
     ]
   },
   {
@@ -340,11 +412,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2026/10/a-invasao-vertical-dos-barbaros-e.html",
     "palavras_titulo": [
-      "bastião",
+      "ordem",
       "interna",
-      "ruína",
-      "civilização",
-      "ordem"
+      "bastião",
+      "perene",
+      "civilização"
     ]
   },
   {
@@ -352,11 +424,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2026/10/sob-o-estandarte-de-cristo-rei-lei.html",
     "palavras_titulo": [
-      "cristo",
-      "resistência",
-      "moral",
+      "tirania",
+      "imperativo",
       "realeza",
-      "natural"
+      "moral",
+      "social"
     ]
   },
   {
@@ -364,11 +436,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2026/10/da-condenacao-reabilitacao-os.html",
     "palavras_titulo": [
-      "mutação",
-      "inversão",
-      "igreja",
       "faustina",
-      "conciliar"
+      "mariawitas",
+      "inversão",
+      "lógica",
+      "mutação"
     ]
   },
   {
@@ -376,11 +448,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2026/09/da-ordem-natural-ao-estado-moderno.html",
     "palavras_titulo": [
-      "igreja",
-      "estado",
+      "ordem",
       "crítica",
       "hobbes",
-      "hoppe"
+      "hoppe",
+      "estado"
     ]
   },
   {
@@ -388,23 +460,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2026/09/da-ordem-natural-ao-estado-moderno.html",
     "palavras_titulo": [
-      "igreja",
-      "estado",
+      "ordem",
       "crítica",
       "hobbes",
-      "hoppe"
-    ]
-  },
-  {
-    "tag": "Carlos Bezerra",
-    "ocorrencias": 1,
-    "exemplo_post": "https://f1descatholica.blogspot.com/2026/09/da-redencao-dogmatica-reparacao.html",
-    "palavras_titulo": [
-      "redenção",
-      "gnóstica",
-      "mundo",
-      "anatomia",
-      "conciliar"
+      "hoppe",
+      "estado"
     ]
   },
   {
@@ -414,7 +474,7 @@
     "palavras_titulo": [
       "teológico",
       "santuário",
-      "usurpação",
+      "irmã",
       "diagnóstico",
       "amapola"
     ]
@@ -424,11 +484,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2026/06/atila-sinke-guimaraes-e-nova-teologia.html",
     "palavras_titulo": [
-      "eclesial",
-      "sinke",
       "atila",
-      "gênese",
-      "teologia"
+      "guimarães",
+      "sinke",
+      "teologia",
+      "obra"
     ]
   },
   {
@@ -436,11 +496,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2026/06/a-sinodalidade-como-veiculo-da-agenda.html",
     "palavras_titulo": [
-      "reset",
-      "grande",
+      "sinodalidade",
       "espiritual",
-      "como",
-      "agenda"
+      "global",
+      "grande",
+      "veículo"
     ]
   },
   {
@@ -448,11 +508,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2026/06/leao-xiv-e-vitoria-da-revolucao.html",
     "palavras_titulo": [
-      "comunicação",
-      "vitória",
-      "revolução",
       "leiga",
-      "para"
+      "revolução",
+      "comunicação",
+      "leão",
+      "nomeação"
     ]
   },
   {
@@ -460,11 +520,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2026/06/o-sagrado-coracao-e-o-concilio-vaticano.html",
     "palavras_titulo": [
-      "missa",
-      "revolução",
+      "católicos",
       "sagrado",
-      "coração",
-      "contra"
+      "devem",
+      "resistir",
+      "revolução"
     ]
   },
   {
@@ -472,11 +532,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2026/06/a-evolucao-de-ed-mazza-e-logica-da.html",
     "palavras_titulo": [
-      "mazza",
       "evolução",
+      "lógica",
+      "mazza",
       "sedevacantista",
-      "questão",
-      "lógica"
+      "questão"
     ]
   },
   {
@@ -484,11 +544,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2026/06/flavio-josefo-os-essenios-e-as-raizes.html",
     "palavras_titulo": [
-      "irracionalismo",
       "josefo",
-      "flávio",
+      "gnóstico",
       "essênios",
-      "raízes"
+      "raízes",
+      "flávio"
     ]
   },
   {
@@ -497,10 +557,10 @@
     "exemplo_post": "https://f1descatholica.blogspot.com/2026/06/homero-de-oliveira-johas-um-intelectual.html",
     "palavras_titulo": [
       "homero",
-      "intelectual",
-      "tradição",
+      "católico",
       "clássica",
-      "johas"
+      "defesa",
+      "intelectual"
     ]
   },
   {
@@ -508,11 +568,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2026/03/livro-o-mundo-virado-de-cabeca-para.html",
     "palavras_titulo": [
-      "cabeça",
       "poder",
+      "global",
       "melanie",
-      "deus",
-      "mundo"
+      "livro",
+      "baixo"
     ]
   },
   {
@@ -520,11 +580,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2026/03/padre-elcio-murucci-e-administracao.html",
     "palavras_titulo": [
-      "vaticano",
       "élcio",
-      "resistência",
-      "submissão",
-      "padre"
+      "entre",
+      "campos",
+      "padre",
+      "murucci"
     ]
   },
   {
@@ -532,11 +592,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2026/03/livro-o-sacrificio-eucaristico-e.html",
     "palavras_titulo": [
-      "eucarístico",
-      "francis",
+      "anglicanismo",
       "livro",
-      "clark",
-      "anglicanismo"
+      "francis",
+      "eucarístico",
+      "sobre"
     ]
   },
   {
@@ -544,10 +604,10 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2026/02/entrevista-exclusiva-com-o-arcebispo.html",
     "palavras_titulo": [
+      "ordem",
+      "arquivos",
       "exclusiva",
-      "talmúdica",
-      "arcebispo",
-      "mundial",
+      "epstein",
       "parte"
     ]
   },
@@ -556,11 +616,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2026/02/livro-anticatolicismo-e-ficcao-do.html",
     "palavras_titulo": [
-      "griffin",
-      "ficção",
+      "anticatolicismo",
+      "livro",
       "século",
-      "susan",
-      "livro"
+      "ficção",
+      "susan"
     ]
   },
   {
@@ -568,11 +628,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2026/01/livro-sobre-duas-asas-fe-humilde-e-bom.html",
     "palavras_titulo": [
-      "novak",
-      "michael",
       "senso",
-      "humilde",
-      "americana"
+      "michael",
+      "duas",
+      "livro",
+      "humilde"
     ]
   },
   {
@@ -580,11 +640,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2026/01/livro-o-pontificado-desastroso-de.html",
     "palavras_titulo": [
+      "desastroso",
       "francisco",
-      "pontificado",
       "dominic",
       "livro",
-      "grigio"
+      "pontificado"
     ]
   },
   {
@@ -592,11 +652,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/12/a-catastrofe-liturgica-destruicao-da-fe.html",
     "palavras_titulo": [
-      "litúrgica",
-      "pelo",
       "invalidez",
+      "pelo",
+      "litúrgica",
       "rito",
-      "moderno"
+      "sombra"
     ]
   },
   {
@@ -605,10 +665,10 @@
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/12/o-movimento-teosofico-esoterico-de.html",
     "palavras_titulo": [
       "quântico",
-      "esotérico",
-      "blavatsky",
       "trajetória",
-      "cristianismo"
+      "movimento",
+      "cristianismo",
+      "teosófico"
     ]
   },
   {
@@ -616,11 +676,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/12/influencias-da-nova-teologia-de-alice.html",
     "palavras_titulo": [
-      "alice",
-      "igreja",
-      "influências",
       "bailey",
-      "teologia"
+      "teologia",
+      "hierarquia",
+      "influências",
+      "católica"
     ]
   },
   {
@@ -629,10 +689,10 @@
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/11/igreja-palmariana-origens-e-contexto.html",
     "palavras_titulo": [
       "contexto",
-      "igreja",
+      "palmariana",
+      "ramo",
       "geral",
-      "sedevacantista",
-      "palmariana"
+      "sedevacantista"
     ]
   },
   {
@@ -640,11 +700,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/11/livro-infiltracao-o-complo-para.html",
     "palavras_titulo": [
-      "igreja",
-      "dentro",
-      "taylor",
+      "livro",
+      "complô",
       "destruir",
-      "complô"
+      "dentro",
+      "taylor"
     ]
   },
   {
@@ -652,11 +712,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/10/os-principais-erros-do-sedevacantismo.html",
     "palavras_titulo": [
-      "sectáriojohn",
-      "sedevacantismo",
       "daly",
-      "principais",
-      "erros"
+      "sedevacantismo",
+      "sectáriojohn",
+      "erros",
+      "principais"
     ]
   },
   {
@@ -664,11 +724,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/10/os-principais-erros-do-sedevacantismo.html",
     "palavras_titulo": [
-      "sectáriojohn",
-      "sedevacantismo",
       "daly",
-      "principais",
-      "erros"
+      "sedevacantismo",
+      "sectáriojohn",
+      "erros",
+      "principais"
     ]
   },
   {
@@ -676,11 +736,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/10/os-principais-erros-do-sedevacantismo.html",
     "palavras_titulo": [
-      "sectáriojohn",
-      "sedevacantismo",
       "daly",
-      "principais",
-      "erros"
+      "sedevacantismo",
+      "sectáriojohn",
+      "erros",
+      "principais"
     ]
   },
   {
@@ -688,11 +748,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/10/os-principais-erros-do-sedevacantismo.html",
     "palavras_titulo": [
-      "sectáriojohn",
-      "sedevacantismo",
       "daly",
-      "principais",
-      "erros"
+      "sedevacantismo",
+      "sectáriojohn",
+      "erros",
+      "principais"
     ]
   },
   {
@@ -700,11 +760,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/10/a-destronizacao-liturgica-de-cristo-rei.html",
     "palavras_titulo": [
-      "litúrgica",
-      "cristo",
-      "festas",
+      "destronização",
       "duas",
-      "teologias"
+      "teologias",
+      "litúrgica",
+      "cristo"
     ]
   },
   {
@@ -713,9 +773,9 @@
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/10/artigos-instituto-mater-boni-consilii.html",
     "palavras_titulo": [
       "instituto",
+      "mater",
       "boni",
       "artigos",
-      "mater",
       "consilii"
     ]
   },
@@ -724,8 +784,8 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/10/tabela-bispos-sedevacantistas-em.html",
     "palavras_titulo": [
-      "sedevacantistas",
       "bispos",
+      "sedevacantistas",
       "tradicionalistas",
       "construção"
     ]
@@ -735,8 +795,8 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/10/tabela-bispos-sedevacantistas-em.html",
     "palavras_titulo": [
-      "sedevacantistas",
       "bispos",
+      "sedevacantistas",
       "tradicionalistas",
       "construção"
     ]
@@ -746,8 +806,8 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/10/tabela-bispos-sedevacantistas-em.html",
     "palavras_titulo": [
-      "sedevacantistas",
       "bispos",
+      "sedevacantistas",
       "tradicionalistas",
       "construção"
     ]
@@ -757,8 +817,8 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/10/dilexi-te-pobreza-como-um-mal-entendido.html",
     "palavras_titulo": [
-      "dilexi",
       "teológico",
+      "dilexi",
       "como",
       "entendido",
       "pobreza"
@@ -769,9 +829,9 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/10/seminario-santissima-trindade.html",
     "palavras_titulo": [
-      "seminário",
       "trindade",
       "santíssima",
+      "seminário",
       "publicações"
     ]
   },
@@ -780,11 +840,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/10/biografia-do-monsenhor-francesco.html",
     "palavras_titulo": [
-      "monsenhor",
-      "francesco",
+      "tradicionalista",
       "biografia",
       "spadafora",
-      "tradicionalista"
+      "monsenhor",
+      "francesco"
     ]
   },
   {
@@ -792,11 +852,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/10/biografia-do-monsenhor-francesco.html",
     "palavras_titulo": [
-      "monsenhor",
-      "francesco",
+      "tradicionalista",
       "biografia",
       "spadafora",
-      "tradicionalista"
+      "monsenhor",
+      "francesco"
     ]
   },
   {
@@ -804,11 +864,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/10/biografia-do-monsenhor-francesco.html",
     "palavras_titulo": [
-      "monsenhor",
-      "francesco",
+      "tradicionalista",
       "biografia",
       "spadafora",
-      "tradicionalista"
+      "monsenhor",
+      "francesco"
     ]
   },
   {
@@ -816,11 +876,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/08/livro-vendo-atraves-da-singularidade.html",
     "palavras_titulo": [
-      "mark",
-      "singularidade",
-      "desvendando",
+      "douglas",
       "livro",
-      "conspiração"
+      "conspiração",
+      "haugen",
+      "através"
     ]
   },
   {
@@ -828,11 +888,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/07/a-supremacia-de-cristo-rei-versus.html",
     "palavras_titulo": [
-      "versus",
-      "ponto",
-      "gregório",
       "homem",
-      "idade"
+      "ponto",
+      "supremacia",
+      "soberania",
+      "gregório"
     ]
   },
   {
@@ -840,11 +900,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/07/entrevista-exclusiva-com-o-arcebispo.html",
     "palavras_titulo": [
-      "entrevista",
       "modernismo",
-      "arcebispo",
       "receio",
-      "parte"
+      "represente",
+      "rosto",
+      "leão"
     ]
   },
   {
@@ -852,8 +912,8 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/05/lista-das-principais-obras-de-orlando.html",
     "palavras_titulo": [
-      "lista",
       "fedeli",
+      "lista",
       "obras",
       "orlando",
       "principais"
@@ -864,11 +924,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/07/a-crise-da-traditionis-custodes-e.html",
     "palavras_titulo": [
-      "autoridade",
-      "traditionis",
+      "esvinculada",
       "ruptura",
+      "autoridade",
       "teologia",
-      "tradição"
+      "verdade"
     ]
   },
   {
@@ -876,11 +936,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/07/o-culto-do-banal-apalhacada.html",
     "palavras_titulo": [
-      "antonio",
       "apalhaçada",
-      "igreja",
-      "banal",
-      "eclesiástica"
+      "imagine",
+      "antonio",
+      "tagle",
+      "cardeal"
     ]
   },
   {
@@ -888,10 +948,10 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/07/uma-confissao-inesperada-tradicao.html",
     "palavras_titulo": [
-      "inesperada",
-      "vaticano",
+      "perdida",
+      "confissão",
       "impedida",
-      "tradição",
+      "vaticano",
       "concílio"
     ]
   },
@@ -900,8 +960,8 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/06/a-crise-pastoral-da-igreja-e-sua.html",
     "palavras_titulo": [
-      "frei",
-      "igreja",
+      "boff",
+      "crise",
       "piedosa",
       "clodovis",
       "transformação"
@@ -912,11 +972,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/06/a-maconaria-e-face-oculta-do.html",
     "palavras_titulo": [
+      "protestantismo",
       "alain",
       "pascal",
-      "protestantismo",
-      "face",
-      "oculta"
+      "oculta",
+      "face"
     ]
   },
   {
@@ -924,11 +984,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/06/a-maconaria-e-face-oculta-do.html",
     "palavras_titulo": [
+      "protestantismo",
       "alain",
       "pascal",
-      "protestantismo",
-      "face",
-      "oculta"
+      "oculta",
+      "face"
     ]
   },
   {
@@ -936,11 +996,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/06/a-demolicao-comecou-antes-do-vaticano.html",
     "palavras_titulo": [
+      "antes",
       "missal",
+      "demolição",
       "revolução",
-      "começou",
-      "vaticano",
-      "demolição"
+      "vaticano"
     ]
   },
   {
@@ -948,11 +1008,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/06/a-demolicao-comecou-antes-do-vaticano.html",
     "palavras_titulo": [
+      "antes",
       "missal",
+      "demolição",
       "revolução",
-      "começou",
-      "vaticano",
-      "demolição"
+      "vaticano"
     ]
   },
   {
@@ -961,9 +1021,9 @@
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/06/o-triunfo-da-ambiguidade-com-leao-xiv.html",
     "palavras_titulo": [
       "revolução",
-      "conciliar",
       "triunfo",
       "leão",
+      "conciliar",
       "ambiguidade"
     ]
   },
@@ -972,11 +1032,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/06/a-quarta-teoria-politica-e-o-neo.html",
     "palavras_titulo": [
-      "teoria",
       "quarta",
-      "política",
+      "neopaganismo",
+      "teoria",
       "dugin",
-      "neopaganismo"
+      "política"
     ]
   },
   {
@@ -984,11 +1044,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/06/a-quarta-teoria-politica-e-o-neo.html",
     "palavras_titulo": [
-      "teoria",
       "quarta",
-      "política",
+      "neopaganismo",
+      "teoria",
       "dugin",
-      "neopaganismo"
+      "política"
     ]
   },
   {
@@ -996,11 +1056,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/06/mais-um-ataque-tradicao-monastica-sob.html",
     "palavras_titulo": [
+      "brambilla",
       "ataque",
       "batuta",
-      "mais",
-      "tradição",
-      "irmã"
+      "irmã",
+      "mais"
     ]
   },
   {
@@ -1008,11 +1068,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/06/mais-um-ataque-tradicao-monastica-sob.html",
     "palavras_titulo": [
+      "brambilla",
       "ataque",
       "batuta",
-      "mais",
-      "tradição",
-      "irmã"
+      "irmã",
+      "mais"
     ]
   },
   {
@@ -1040,10 +1100,10 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/06/o-anglicanismo-na-perspectiva-da.html",
     "palavras_titulo": [
-      "conjuração",
-      "delassus",
+      "anglicanismo",
       "perspectiva",
-      "monsenhor",
+      "anticristã",
+      "delassus",
       "segundo"
     ]
   },
@@ -1052,11 +1112,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/06/o-inferno-e-o-catecismo-do-quem-sou-eu.html",
     "palavras_titulo": [
-      "catecismo",
       "quem",
-      "para",
+      "inferno",
       "julgar",
-      "inferno"
+      "catecismo",
+      "para"
     ]
   },
   {
@@ -1066,9 +1126,9 @@
     "palavras_titulo": [
       "autoridade",
       "condição",
-      "intacta",
-      "pontifícia",
-      "para"
+      "indispensável",
+      "para",
+      "intacta"
     ]
   },
   {
@@ -1076,10 +1136,10 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/05/unidade-de-fe-da-igreja-catolica-e-o.html",
     "palavras_titulo": [
-      "igreja",
       "posição",
       "unidade",
       "resistir",
+      "erro",
       "católica"
     ]
   },
@@ -1088,11 +1148,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/05/critica-de-orlando-fedeli-as-visoes-de.html",
     "palavras_titulo": [
-      "anna",
       "fedeli",
+      "visões",
       "crítica",
-      "orlando",
-      "katharina"
+      "katharina",
+      "emmerick"
     ]
   },
   {
@@ -1102,9 +1162,9 @@
     "palavras_titulo": [
       "parra",
       "vaticano",
+      "peña",
       "farrell",
-      "conclave",
-      "crise"
+      "conclave"
     ]
   },
   {
@@ -1114,9 +1174,9 @@
     "palavras_titulo": [
       "parra",
       "vaticano",
+      "peña",
       "farrell",
-      "conclave",
-      "crise"
+      "conclave"
     ]
   },
   {
@@ -1124,11 +1184,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/03/decadencia-de-uma-igreja-em-movimento.html",
     "palavras_titulo": [
-      "agüer",
-      "igreja",
+      "héctor",
+      "decadência",
       "tornou",
-      "arcebispo",
-      "héctor"
+      "fuga",
+      "agüer"
     ]
   },
   {
@@ -1136,10 +1196,10 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/03/a-heresia-antiliturgica-por-dom.html",
     "palavras_titulo": [
+      "antilitúrgica",
       "ricossa",
       "heresia",
-      "francesco",
-      "antilitúrgica"
+      "francesco"
     ]
   },
   {
@@ -1147,11 +1207,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/03/livro-crise-da-autoridade-na-igreja-os.html",
     "palavras_titulo": [
-      "maxence",
       "autoridade",
-      "igreja",
+      "livro",
       "papas",
-      "vaticano"
+      "vaticano",
+      "maxence"
     ]
   },
   {
@@ -1183,11 +1243,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/02/a-igreja-pos-vaticano-ii-e-uma-religiao.html",
     "palavras_titulo": [
-      "igreja",
+      "retórica",
+      "autenticidade",
       "experiência",
-      "dilui",
-      "vaticano",
-      "profundidade"
+      "religiosa",
+      "vaticano"
     ]
   },
   {
@@ -1195,11 +1255,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/02/a-supressao-do-sodalitium-e-as-medidas.html",
     "palavras_titulo": [
-      "medidas",
+      "transparência",
       "refletem",
-      "falta",
-      "cardeal",
-      "cipriani"
+      "sodalitium",
+      "supressão",
+      "contra"
     ]
   },
   {
@@ -1208,10 +1268,10 @@
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/02/francisco-favorece-migracao.html",
     "palavras_titulo": [
       "francisco",
-      "grandes",
-      "deep",
+      "beneficiando",
       "negócios",
-      "carta"
+      "migração",
+      "deep"
     ]
   },
   {
@@ -1219,11 +1279,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/02/os-lideres-da-igreja-catolica-nao-estao.html",
     "palavras_titulo": [
-      "igreja",
-      "cristo",
-      "medo",
       "claramente",
-      "líderes"
+      "destrutiva",
+      "estão",
+      "líderes",
+      "cristo"
     ]
   },
   {
@@ -1231,11 +1291,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/02/cardeal-blase-cupich-impoe-restricoes.html",
     "palavras_titulo": [
-      "missa",
       "cupich",
-      "cardeal",
       "chicago",
-      "blase"
+      "cardeal",
+      "tridentina",
+      "missa"
     ]
   },
   {
@@ -1244,10 +1304,10 @@
     "exemplo_post": "https://f1descatholica.blogspot.com/2025/02/livro-quando-o-mar-se-retira-tragedia.html",
     "palavras_titulo": [
       "jean",
-      "igreja",
-      "século",
-      "quando",
-      "livro"
+      "pierre",
+      "livro",
+      "retira",
+      "século"
     ]
   },
   {
@@ -1255,10 +1315,10 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/12/livro-mouth-of-lion-de-david-allen.html",
     "palavras_titulo": [
-      "bispo",
-      "antônio",
+      "david",
+      "livro",
+      "mouth",
       "white",
-      "allen",
       "trabalho"
     ]
   },
@@ -1268,10 +1328,10 @@
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/12/para-francisco-libertinos-e-adulteros.html",
     "palavras_titulo": [
       "francisco",
-      "adúlteros",
-      "igreja",
+      "coabitam",
+      "vindos",
       "casados",
-      "libertinos"
+      "quanto"
     ]
   },
   {
@@ -1279,11 +1339,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/12/livro-o-protestantismo-assassino-no.html",
     "palavras_titulo": [
-      "defaye",
-      "religiosos",
-      "protestantismo",
-      "assassino",
-      "conflitos"
+      "livro",
+      "século",
+      "michel",
+      "violência",
+      "frança"
     ]
   },
   {
@@ -1291,11 +1351,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/12/irmao-michael-dimond-e-um-dos-lideres.html",
     "palavras_titulo": [
-      "most",
-      "michael",
+      "dimond",
+      "mosteiro",
       "líderes",
-      "monastery",
-      "holy"
+      "holy",
+      "irmão"
     ]
   },
   {
@@ -1303,11 +1363,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/12/artigo-os-sete-pecados-contra-o.html",
     "palavras_titulo": [
-      "gerhard",
+      "contra",
+      "artigo",
+      "espírito",
       "sete",
-      "santo",
-      "sinodal",
-      "contra"
+      "cardeal"
     ]
   },
   {
@@ -1316,10 +1376,10 @@
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/12/substituindo-o-natal-como-misterio-da.html",
     "palavras_titulo": [
       "pagãs",
-      "como",
-      "deus",
-      "substituindo",
-      "pela"
+      "pela",
+      "natal",
+      "encarnação",
+      "deus"
     ]
   },
   {
@@ -1327,11 +1387,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/12/papa-bento-xvi-nunca-renunciou-e-o-papa.html",
     "palavras_titulo": [
-      "nunca",
-      "renunciou",
+      "alexis",
       "francisco",
-      "bugnolo",
-      "verdadeiro"
+      "renunciou",
+      "papa",
+      "nunca"
     ]
   },
   {
@@ -1339,11 +1399,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/12/papa-bento-xvi-nunca-renunciou-e-o-papa.html",
     "palavras_titulo": [
-      "nunca",
-      "renunciou",
+      "alexis",
       "francisco",
-      "bugnolo",
-      "verdadeiro"
+      "renunciou",
+      "papa",
+      "nunca"
     ]
   },
   {
@@ -1352,10 +1412,34 @@
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/11/exegeses-eroticamente-imaginativas-do.html",
     "palavras_titulo": [
       "eroticamente",
-      "pasolini",
-      "novo",
+      "pregador",
       "padre",
-      "pontifícia"
+      "pasolini",
+      "exegeses"
+    ]
+  },
+  {
+    "tag": "beguardis",
+    "ocorrencias": 1,
+    "exemplo_post": "https://f1descatholica.blogspot.com/2024/12/enciclica-mirari-vos-de-gregorio-xvi.html",
+    "palavras_titulo": [
+      "gregório",
+      "unidade",
+      "indiferentismo",
+      "religioso",
+      "liberalismo"
+    ]
+  },
+  {
+    "tag": "wiclefitas",
+    "ocorrencias": 1,
+    "exemplo_post": "https://f1descatholica.blogspot.com/2024/12/enciclica-mirari-vos-de-gregorio-xvi.html",
+    "palavras_titulo": [
+      "gregório",
+      "unidade",
+      "indiferentismo",
+      "religioso",
+      "liberalismo"
     ]
   },
   {
@@ -1364,10 +1448,10 @@
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/11/livro-la-ultima-etapa-de-la.html",
     "palavras_titulo": [
       "gobierno",
-      "etapa",
-      "mundial",
-      "judío",
-      "última"
+      "livro",
+      "última",
+      "federico",
+      "etapa"
     ]
   },
   {
@@ -1375,11 +1459,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/11/livro-estudo-das-seitas-hare.html",
     "palavras_titulo": [
-      "estudo",
-      "hare",
-      "mcdowell",
+      "krishna",
       "teosofia",
-      "stewart"
+      "mormonismo",
+      "livro",
+      "testemunhas"
     ]
   },
   {
@@ -1387,11 +1471,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/11/livro-estudo-das-seitas-hare.html",
     "palavras_titulo": [
-      "estudo",
-      "hare",
-      "mcdowell",
+      "krishna",
       "teosofia",
-      "stewart"
+      "mormonismo",
+      "livro",
+      "testemunhas"
     ]
   },
   {
@@ -1399,11 +1483,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/11/uma-carta-aberta-para-bispo-clarence.html",
     "palavras_titulo": [
-      "clarence",
-      "bispo",
-      "thuc",
-      "aberta",
-      "erros"
+      "mario",
+      "erros",
+      "profano",
+      "sagrado",
+      "aberta"
     ]
   },
   {
@@ -1411,11 +1495,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/11/autores-e-apologistas-catolicos-que.html",
     "palavras_titulo": [
+      "católicos",
       "catolicismo",
-      "autores",
-      "tratam",
       "apologistas",
-      "católicos"
+      "autores",
+      "tratam"
     ]
   },
   {
@@ -1423,11 +1507,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/11/autores-e-apologistas-catolicos-que.html",
     "palavras_titulo": [
+      "católicos",
       "catolicismo",
-      "autores",
-      "tratam",
       "apologistas",
-      "católicos"
+      "autores",
+      "tratam"
     ]
   },
   {
@@ -1435,11 +1519,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/11/autores-e-apologistas-catolicos-que.html",
     "palavras_titulo": [
+      "católicos",
       "catolicismo",
-      "autores",
-      "tratam",
       "apologistas",
-      "católicos"
+      "autores",
+      "tratam"
     ]
   },
   {
@@ -1447,11 +1531,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/11/autores-e-apologistas-catolicos-que.html",
     "palavras_titulo": [
+      "católicos",
       "catolicismo",
-      "autores",
-      "tratam",
       "apologistas",
-      "católicos"
+      "autores",
+      "tratam"
     ]
   },
   {
@@ -1459,11 +1543,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/11/autores-e-apologistas-catolicos-que.html",
     "palavras_titulo": [
+      "católicos",
       "catolicismo",
-      "autores",
-      "tratam",
       "apologistas",
-      "católicos"
+      "autores",
+      "tratam"
     ]
   },
   {
@@ -1471,11 +1555,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/11/autores-e-apologistas-catolicos-que.html",
     "palavras_titulo": [
+      "católicos",
       "catolicismo",
-      "autores",
-      "tratam",
       "apologistas",
-      "católicos"
+      "autores",
+      "tratam"
     ]
   },
   {
@@ -1483,11 +1567,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/11/autores-e-apologistas-catolicos-que.html",
     "palavras_titulo": [
+      "católicos",
       "catolicismo",
-      "autores",
-      "tratam",
       "apologistas",
-      "católicos"
+      "autores",
+      "tratam"
     ]
   },
   {
@@ -1495,11 +1579,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/11/autores-e-apologistas-catolicos-que.html",
     "palavras_titulo": [
+      "católicos",
       "catolicismo",
-      "autores",
-      "tratam",
       "apologistas",
-      "católicos"
+      "autores",
+      "tratam"
     ]
   },
   {
@@ -1507,11 +1591,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/11/autores-e-apologistas-catolicos-que.html",
     "palavras_titulo": [
+      "católicos",
       "catolicismo",
-      "autores",
-      "tratam",
       "apologistas",
-      "católicos"
+      "autores",
+      "tratam"
     ]
   },
   {
@@ -1519,11 +1603,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/11/autores-e-apologistas-catolicos-que.html",
     "palavras_titulo": [
+      "católicos",
       "catolicismo",
-      "autores",
-      "tratam",
       "apologistas",
-      "católicos"
+      "autores",
+      "tratam"
     ]
   },
   {
@@ -1531,11 +1615,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/11/autores-e-apologistas-catolicos-que.html",
     "palavras_titulo": [
+      "católicos",
       "catolicismo",
-      "autores",
-      "tratam",
       "apologistas",
-      "católicos"
+      "autores",
+      "tratam"
     ]
   },
   {
@@ -1543,11 +1627,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/10/descuido-com-identidade-catolica-lece.html",
     "palavras_titulo": [
-      "ambígua",
       "andrógina",
-      "identidade",
+      "luce",
       "católica",
-      "luce"
+      "identidade",
+      "descuido"
     ]
   },
   {
@@ -1555,11 +1639,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/10/protestantismo-historia-oculta-e.html",
     "palavras_titulo": [
-      "impacto",
-      "barraycoa",
       "protestantismo",
+      "livro",
       "contemporáneo",
-      "mundo"
+      "oculta",
+      "impacto"
     ]
   },
   {
@@ -1567,11 +1651,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/10/a-igreja-sinodal-altera-o-papado-e.html",
     "palavras_titulo": [
-      "igreja",
+      "altera",
       "papado",
-      "natureza",
-      "sinodal",
-      "arcebispo"
+      "própria",
+      "católica",
+      "natureza"
     ]
   },
   {
@@ -1579,11 +1663,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/10/livros-morte-e-restauracao-da-cultura.html",
     "palavras_titulo": [
-      "morte",
-      "restauração",
       "cristã",
       "livros",
-      "john"
+      "cultura",
+      "senior",
+      "morte"
     ]
   },
   {
@@ -1591,11 +1675,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/10/livros-morte-e-restauracao-da-cultura.html",
     "palavras_titulo": [
-      "morte",
-      "restauração",
       "cristã",
       "livros",
-      "john"
+      "cultura",
+      "senior",
+      "morte"
     ]
   },
   {
@@ -1603,11 +1687,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/10/intervencao-na-ordem-de-malta-abuso-de.html",
     "palavras_titulo": [
-      "abuso",
-      "poder",
       "francisco",
+      "ordem",
       "malta",
-      "intervenção"
+      "intervenção",
+      "poder"
     ]
   },
   {
@@ -1616,10 +1700,10 @@
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/10/judeus-convertidos-atuaram-no-vaticano.html",
     "palavras_titulo": [
       "atuaram",
+      "declaração",
       "judeus",
-      "vaticano",
-      "nostra",
-      "aetate"
+      "aetate",
+      "vaticano"
     ]
   },
   {
@@ -1628,10 +1712,10 @@
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/10/removido-pelo-papa-francisco-bispo.html",
     "palavras_titulo": [
       "francisco",
-      "bispo",
-      "pelo",
       "papa",
-      "martin"
+      "pelo",
+      "bispo",
+      "holley"
     ]
   },
   {
@@ -1639,9 +1723,9 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/10/citacoes-profecia-de-nossa-senhora-la.html",
     "palavras_titulo": [
-      "nossa",
-      "profecias",
       "senhora",
+      "profecias",
+      "nossa",
       "salette"
     ]
   },
@@ -1653,8 +1737,8 @@
       "américo",
       "converter",
       "cardeal",
-      "aguiar",
-      "jovens"
+      "jovens",
+      "queremos"
     ]
   },
   {
@@ -1663,7 +1747,7 @@
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/10/visao-controversa-sobre.html",
     "palavras_titulo": [
       "timothy",
-      "padre",
+      "radcliffe",
       "controversa",
       "homossexualidade",
       "sobre"
@@ -1674,11 +1758,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/10/abuso-de-poder-bispo-dominique-touvet.html",
     "palavras_titulo": [
-      "abuso",
-      "poder",
+      "dominique",
       "bispo",
-      "touvet",
-      "dominique"
+      "poder",
+      "abuso",
+      "touvet"
     ]
   },
   {
@@ -1686,11 +1770,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/10/sinodalidade-e-reforma-da-igreja.html",
     "palavras_titulo": [
+      "sinodalidade",
       "czerny",
-      "igreja",
-      "michael",
       "cardeal",
-      "sinodalidade"
+      "igreja",
+      "reforma"
     ]
   },
   {
@@ -1699,10 +1783,10 @@
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/10/francisco-duvidas-quanto-ao-espirito.html",
     "palavras_titulo": [
       "francisco",
-      "dúvidas",
-      "quanto",
       "papa",
-      "santo"
+      "quanto",
+      "espírito",
+      "dúvidas"
     ]
   },
   {
@@ -1710,9 +1794,9 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/10/reforma-liturgica-movimento.html",
     "palavras_titulo": [
+      "litúrgica",
       "movimento",
       "neocatecumenal",
-      "litúrgica",
       "reforma"
     ]
   },
@@ -1723,8 +1807,8 @@
     "palavras_titulo": [
       "francisco",
       "abortismo",
-      "ações",
       "papa",
+      "ações",
       "favor"
     ]
   },
@@ -1735,8 +1819,8 @@
     "palavras_titulo": [
       "francisco",
       "abortismo",
-      "ações",
       "papa",
+      "ações",
       "favor"
     ]
   },
@@ -1745,11 +1829,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/09/livro-no-crisis-in-catholic-church.html",
     "palavras_titulo": [
-      "crisis",
-      "livro",
-      "catholic",
       "church",
-      "simon"
+      "livro",
+      "simon",
+      "catholic",
+      "galloway"
     ]
   },
   {
@@ -1757,11 +1841,11 @@
     "ocorrencias": 1,
     "exemplo_post": "https://f1descatholica.blogspot.com/2024/08/sedevacantismo-livros.html",
     "palavras_titulo": [
-      "paulo",
-      "papa",
       "padre",
+      "papa",
+      "livro",
       "sedevacantismo",
-      "vaticano"
+      "joaquín"
     ]
   }
 ]
