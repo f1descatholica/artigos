@@ -1,3 +1,4 @@
+
 # Abortismo  
 1973 Abortismo => abortismo  
 Caso Roe v. Wade => abortismo  
@@ -233,7 +234,8 @@ livros => livros
 1738 Encíclica In eminenti => maconaria  
 
 # Materialismo  
-Marxismo => materialismo  
+Marxismo => materialismo 
+Materialismo => materialismo  
 1677 Monismo => materialismo  
 Escola de Frankfurt => materialismo  
 
@@ -254,8 +256,7 @@ Relativismo => modernismo
 1950 Encíciclica Humani Generis => naturalismo  
 1955 Evolucionismo espiritual => naturalismo  
 Evolucionismo => naturalismo  
-Racionalismo🗿 => naturalismo  
-Materialismo => naturalismo  
+Racionalismo🗿 => naturalismo
 Positivismo => naturalismo  
 
 # neoplatonismo
